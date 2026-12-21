@@ -18,6 +18,7 @@ The following programs are currently part of this repository:
 - [HelloWorld.java](HelloWorld.java) – A basic Java program to display a message on the console.
 - [Addition.java](Addition.java) – A program to perform the addition of two numbers.
 - [Subtraction.java](Subtraction.java) – A program to perform the subtraction of two numbers.
+- [Calculator.java](Calculator.java) – A calculator that takes user input and performs addition, subtraction, multiplication and division using switch case.
 
 🚀 How to Run
 To run the Java programs on your local machine:
