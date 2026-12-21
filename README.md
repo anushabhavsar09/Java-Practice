@@ -19,7 +19,8 @@ The following programs are currently part of this repository:
 - [Addition.java](Addition.java) – A program to perform the addition of two numbers.
 - [Subtraction.java](Subtraction.java) – A program to perform the subtraction of two numbers.
 - [Calculator.java](Calculator.java) – A calculator that takes user input and performs addition, subtraction, multiplication and division using switch case.
-
+- [SwapNumbers.java](SwapNumbers.java) – A program to swap two numbers using a temporary variable.
+  
 🚀 How to Run
 To run the Java programs on your local machine:
 1. Install JDK 21 and Git.
